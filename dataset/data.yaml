@@ -1,0 +1,12 @@
+train: train/images
+val: val/images
+
+nc: 6
+
+names:
+  0: bike
+  1: bus
+  2: truck
+  3: autorickshaw
+  4: car
+  5: tempo
